@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - Fresh Fruits</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product-details">
+  
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar__header">
+      <a href="index.html" class="sidebar__logo">
+        <span class="sidebar__logo-icon">🍎</span>
+        <span class="sidebar__logo-text">Fresh Fruits</span>
+      </a>
+    </div>
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link" data-nav-link>
+            <span class="nav__icon">🏪</span>
+            <span class="nav__text">Products</span>
+            <span class="nav__abbr">PR</span>
+          </a>
+        </li>
+        <li class="nav__item">
+          <a href="cart.html" class="nav__link" data-nav-link>
+            <span class="nav__icon">🛒</span>
+            <span class="nav__text">Cart</span>
+            <span class="nav__abbr">CT</span>
+            <span class="nav__badge" data-cart-badge>0</span>
+          </a>
+        </li>
+        <li class="nav__item">
+          <a href="checkout.html" class="nav__link" data-nav-link>
+            <span class="nav__icon">💳</span>
+            <span class="nav__text">Checkout</span>
+            <span class="nav__abbr">CO</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="page-header">
+      <h1 class="page-header__title">Product Details</h1>
+    </header>
+    <main>
+      <div data-product-details>
+        <!-- Product details will be rendered here by JavaScript -->
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
